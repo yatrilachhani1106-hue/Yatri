@@ -15,16 +15,14 @@ jobs:
       - name: Test OpenAI API
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-        run: |curl --fail-with-body --silent --show-error \
-            https://api.openai.com/v1/models \
-            -H "Authorization: Bearer $OPENAI_API_KEY"
+    run: |
           set -e
-          curl -sS https://api.openai.com/v1/responses \
+          curl --fail-with-body --silent --show-error \
+            https://api.openai.com/v1/responses \
             -H "Content-Type: application/json" \
             -H "Authorization: Bearer $OPENAI_API_KEY" \
             -d '{
               "model": "gpt-4.1-mini",
-              "input": "Say Hello! OpenAI API is connected."
+              "input": "Say hello! OpenAI API is connected."
             }' > response.json
-
           cat response.json
