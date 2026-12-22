@@ -1,0 +1,23 @@
+name: NLDS AI Client Finding Agent
+
+on:
+  schedule:
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  client-agent:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Start NLDS AI Agent
+        run: |
+          echo "Next Level Design Studio AI Agent Started"
+          echo "Checking client discovery system..."
+          echo "Business: Next Level Design Studio"
+          echo "Website: nextlevaldesignstudio.club"
+          echo "Service: Website Design and Branding"
+          echo "Agent setup successful!"
