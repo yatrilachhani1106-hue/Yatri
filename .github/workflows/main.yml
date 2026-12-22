@@ -1,15 +1,28 @@
-name: My First Workflow
+
+name: OpenAI API Test
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
-  workflow_dispatch:
 
 jobs:
   test:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Welcome
-        run: echo "My GitHub workflow is working!"
+      - name: Test OpenAI API
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          set -e
+          curl -sS https://api.openai.com/v1/responses \
+            -H "Content-Type: application/json" \
+            -H "Authorization: Bearer $OPENAI_API_KEY" \
+            -d '{
+              "model": "gpt-4.1-mini",
+              "input": "Say Hello! OpenAI API is connected."
+            }' > response.json
+
+          cat response.json
