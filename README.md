@@ -1,30 +1,33 @@
-# Yatri# Hi, I'm Yatri Lachhanee 👋
+# Hi, I'm Yatri Lachhanee 👋
 
 ### Founder & Director | Next Level Design Studio
 
-I am a Creative Web Designer and AI Automation Enthusiast, passionate about building modern digital experiences and intelligent business solutions.
+**Professional portfolio — 5+ years in web design, graphic design, branding, UI/UX & AI automation.**
 
-## 🚀 My Expertise
-- Website Design & Development
-- UI/UX Design
-- Graphic Design & Branding
-- AI Automation & AI Agents
-- Digital Product Development
+I am a creative web designer and AI automation enthusiast, passionate about building modern digital experiences and intelligent business solutions.
 
-## 🛠️ Tools & Technologies
-- HTML
-- CSS
-- JavaScript
-- GitHub
-- Figma
-- Canva
-- AI Development Tools
+## 🚀 My expertise
 
-## 🌐 Connect With Me
-- Email: nextleval26@gmail.com
-- Instagram: @nextlevel_design_studio26
+- 🌐 Website design & development
+- 🎨 UI/UX design
+- ✨ Graphic design & branding
+- 🤖 AI automation & AI agents (Python + OpenAI API)
+- 📱 Digital product development
 
-## 💼 My Studio
-Next Level Design Studio
+## 🛠️ Tools & technologies
 
-*Turning Creative Ideas Into Digital Reality.*
+- HTML · CSS · JavaScript · Python
+- GitHub · Figma · Canva
+- OpenAI API and AI development tools
+
+## 🌐 Connect with me
+
+- 📧 Email: [nextleval26@gmail.com](mailto:nextleval26@gmail.com)
+- 📸 Instagram: [@nextlevel_design_studio26](https://www.instagram.com/nextlevel_design_studio26/)
+- 👤 GitHub profile: [@yatrilachhani1106-hue](https://github.com/yatrilachhani1106-hue)
+
+## 💼 My studio
+
+**Next Level Design Studio** — *Turning Creative Ideas Into Digital Reality.*
+
+⭐ *Star this repository or follow me if you'd like to see more design + AI work!*
